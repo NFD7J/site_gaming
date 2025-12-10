@@ -35,11 +35,15 @@
                             <a class="nav-link" href="index.php?page=contact">Contact</a>
                         </li>
 
-                        <!-- si l'utilsateur est pas connecté affiche login sinon affiche profil, logout et panier -->
+                        <!-- si l'utilisateur est pas connecté affiche login sinon affiche profil, logout et panier -->
                         <?php if(!isset($_SESSION["isconnected"]) ||  $_SESSION["isconnected"]==false): ?>
 
                             <li class="nav-item mx-3">
                                 <a class="nav-link" href="index.php?page=login">Login</a>
+                            </li>
+
+                            <li class="nav-item mx-3">
+                                <a class="nav-link" href="index.php?page=inscription">inscription</a>
                             </li>
 
                         <?php else: ?>
