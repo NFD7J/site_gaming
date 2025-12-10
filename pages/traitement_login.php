@@ -8,6 +8,9 @@ if(!empty($_POST["email"]) && !empty($_POST["password"])){
         if($user["email"]==$_POST["email"] && $user["password"]==$_POST["password"]){
             $_SESSION["isconnected"] = true;
             $_SESSION["pseudo"] = $user["pseudo"];
+            if($user("status")=="admin"){
+               $_SESSION["admin"]=true; 
+            }
             header("location:index.php");
             exit();
         }
