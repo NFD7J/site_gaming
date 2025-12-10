@@ -63,7 +63,7 @@
 
         <!-- popup suppression -->
         <?php 
-        include_once("js/popup_suppression.php");
+        include_once("js/popup_suppression_jeux.php");
         ?>
     </div>
 
