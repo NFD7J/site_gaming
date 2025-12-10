@@ -1,5 +1,5 @@
 <script defer>
-let suppr = document.querySelectorAll("button.btn-danger")
+let suppr = document.querySelectorAll("button#suppr_jeux")
 suppr.forEach(button => {
     button.addEventListener("click",(e)=> {
     // Création du fond du modal

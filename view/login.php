@@ -27,8 +27,10 @@
 
 <?php else: ?>
 
-<div class="container vh-100 vw-100 text-center d-flex align-items-center justify-content-center">
+<div class="container vh-100 vw-100 text-center d-flex flex-column align-items-center justify-content-center">
     <h1>Bienvenue à vous <?php echo $_SESSION["pseudo"] ?></h1>
+    <button class="btn btn-danger" id="suppr_compte">supprimer compte</button>
 </div>
 
+<?php require("js/popup_suppression_compte.php")?>
 <?php endif;?>

@@ -8,6 +8,7 @@ if(!empty($_POST["email"]) && !empty($_POST["password"])){
         if($user["email"]==$_POST["email"] && $user["password"]==$_POST["password"]){
             $_SESSION["isconnected"] = true;
             $_SESSION["pseudo"] = $user["pseudo"];
+            $_SESSION["email"]=$user["email"];
             if($user["status"]=="admin"){
                $_SESSION["admin"]=true; 
             }

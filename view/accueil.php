@@ -44,7 +44,7 @@
                     <?php if(isset($_SESSION["admin"]) && $_SESSION["admin"]==true): ?>
                         <div class="d-flex justify-content-center">
                             <button value="<?php echo $article["id_jeux"] ?>" class="btn btn-danger m-2">supprimer</button>
-                            <a href="index.php?page=modifier_jeu&id=<?php echo $article["id_jeux"]?>" class="btn btn-primary m-2">Modifier</a>
+                            <a href="index.php?page=modifier_jeu&id=<?php echo $article["id_jeux"]?>" id="suppr_jeux" class="btn btn-primary m-2">Modifier</a>
                         </div>
                         
                     <!-- si l'utilisateur est connecté on ajoute le boutton ajouter au panier -->
